@@ -31,7 +31,7 @@ Built with React + TailwindCSS + Framer Motion, it combines precision engineerin
 
 ---
 🗂️ Project Structure
-
+```bash
 corelander/
 │
 ├── src/
@@ -60,6 +60,7 @@ corelander/
 ├── tailwind.config.js
 ├── postcss.config.js
 └── README.md
+```
 
 ---
 ⚙️ Installation & Setup
@@ -85,6 +86,7 @@ http://localhost:3000
 ---
 Live project demo
 
+https://cerulean-strudel-cb7bc4.netlify.app
 ---
 
 🖼️ Screenshots
