@@ -1,0 +1,18 @@
+<svg width="200" height="120" viewBox="0 0 200 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g stroke="#888" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Drone body -->
+    <rect x="80" y="50" width="40" height="20" rx="4" fill="#555"></rect>
+    <!-- Propeller arms -->
+    <line x1="60" y1="40" x2="80" y2="60"></line>
+    <line x1="140" y1="60" x2="160" y2="40"></line>
+    <line x1="60" y1="80" x2="80" y2="70"></line>
+    <line x1="140" y1="70" x2="160" y2="80"></line>
+    <!-- Propellers -->
+    <circle cx="60" cy="40" r="6" stroke="#aaa"></circle>
+    <circle cx="160" cy="40" r="6" stroke="#aaa"></circle>
+    <circle cx="60" cy="80" r="6" stroke="#aaa"></circle>
+    <circle cx="160" cy="80" r="6" stroke="#aaa"></circle>
+    <!-- Camera pod -->
+    <rect x="95" y="68" width="10" height="6" rx="1" fill="#666"></rect>
+  </g>
+</svg>
